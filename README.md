@@ -1,0 +1,2 @@
+# Sumofdigonalmatrix-Java
+Sumofdigonalmatrix Java
